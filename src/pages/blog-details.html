@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Post | Traveluxe Reading</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3B82F6',
+                        secondary: '#06B6D4',
+                        accent: '#F59E0B',
+                    },
+                    fontFamily: {
+                        montserrat: ['Montserrat', 'sans-serif'],
+                        inter: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="bg-slate-950 text-slate-100 font-inter overflow-x-hidden">
+
+    <header id="navbar" class="fixed top-0 left-0 w-full z-50 py-4">
+        <div class="container mx-auto px-4 md:px-8">
+            <nav class="flex items-center justify-between glass-dark px-6 py-4 rounded-2xl shadow-lg border border-white/10">
+                <a href="../../index.html" class="flex items-center gap-2">
+                    <div class="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center">
+                        <i data-lucide="plane" class="text-white w-6 h-6"></i>
+                    </div>
+                    <span class="text-2xl font-bold font-montserrat tracking-tight"><span class="text-blue-500">Trave</span>luxe</span>
+                </a>
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="../../index.html" class="nav-link font-medium">Home</a>
+                    <a href="destinations.html" class="nav-link font-medium">Destinations</a>
+                    <a href="blog.html" class="nav-link font-medium">Blog</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="pt-32 pb-24">
+        <article class="container mx-auto px-4 md:px-8 max-w-4xl">
+            <header class="mb-12" data-aos="fade-up">
+                <div class="flex items-center gap-4 text-xs font-bold text-blue-400 uppercase tracking-widest mb-6">
+                    <span>Adventure</span>
+                    <span class="w-1 h-1 bg-slate-600 rounded-full"></span>
+                    <span>Mar 12, 2026</span>
+                </div>
+                <h1 class="text-4xl md:text-6xl font-black font-montserrat mb-8 leading-tight">The Ultimate Guide to Road Tripping Across New Zealand</h1>
+                
+                <div class="flex items-center gap-4 mb-10">
+                    <img src="https://i.pravatar.cc/100?u=auth" alt="Author" class="w-12 h-12 rounded-full border border-blue-500">
+                    <div>
+                        <span class="block font-bold">Alexander Wright</span>
+                        <span class="text-xs text-slate-500 uppercase">Travel Expert & Photographer</span>
+                    </div>
+                </div>
+
+                <div class="rounded-[40px] overflow-hidden shadow-2xl aspect-video mb-12">
+                    <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80" alt="Article Hero" class="w-full h-full object-cover">
+                </div>
+            </header>
+
+            <div class="prose prose-invert prose-lg max-w-none text-slate-300 leading-relaxed space-y-8" data-aos="fade-up">
+                <p class="text-xl text-white font-medium italic border-l-4 border-blue-600 pl-6 py-2 bg-blue-600/5 rounded-r-2xl">"New Zealand isn't just a destination; it's a feeling of freedom that stays with you long after the journey ends."</p>
+                
+                <p>There's something magical about hitting the open roads in a campervan, with nothing but the Southern Alps on your horizon and the wind in your hair. New Zealand, or Aotearoa, offers some of the world's most diverse landscapes in a relatively small area.</p>
+                
+                <h2 class="text-3xl font-bold font-montserrat text-white mt-12 mb-4">Starting Your Journey</h2>
+                <p>Most travelers begin their journey in either Auckland or Christchurch. While the North Island is home to geothermal wonders and vibrant culture, the South Island is where you'll find those dramatic mountain ranges and turquoise lakes you've seen in the movies.</p>
+                
+                <div class="grid md:grid-cols-2 gap-8 my-12">
+                    <img src="https://images.unsplash.com/photo-1533659828870-95ee305ceead?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Landscape" class="rounded-3xl shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1527631746610-bca00a040d60?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Landscape" class="rounded-3xl shadow-lg">
+                </div>
+
+                <h2 class="text-3xl font-bold font-montserrat text-white mt-12 mb-4">Essential Tips</h2>
+                <ul class="list-disc pl-6 space-y-4">
+                    <li><strong class="text-white">Respect the Land:</strong> New Zealanders are deeply connected to their environment. Always follow "Leave No Trace" principles.</li>
+                    <li><strong class="text-white">Freedom Camping:</strong> Use apps like CamperMate to find authorized sites and avoid heavy fines.</li>
+                    <li><strong class="text-white">Drive on the Left:</strong> If you're coming from the US or Europe, remember we drive on the left side of the road!</li>
+                </ul>
+
+                <p>Whether you're skydiving in Queenstown or drinking wine in Marlborough, every mile in New Zealand tells a story. Pack your bags, rent that van, and find your own adventure.</p>
+            </div>
+
+            <footer class="mt-20 pt-12 border-t border-white/5" data-aos="fade-up">
+                <div class="flex flex-wrap gap-4 mb-12">
+                    <span class="bg-slate-900 px-4 py-2 rounded-xl text-sm font-bold text-slate-400">#Adventure</span>
+                    <span class="bg-slate-900 px-4 py-2 rounded-xl text-sm font-bold text-slate-400">#NewZealand</span>
+                    <span class="bg-slate-900 px-4 py-2 rounded-xl text-sm font-bold text-slate-400">#RoadTrip</span>
+                </div>
+            </footer>
+        </article>
+    </main>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            lucide.createIcons();
+            AOS.init({ duration: 800, once: true });
+        });
+    </script>
+</body>
+</html>

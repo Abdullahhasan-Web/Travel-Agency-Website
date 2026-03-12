@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Packages | Traveluxe Adventure</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3B82F6',
+                        secondary: '#06B6D4',
+                        accent: '#F59E0B',
+                        dark: '#0F172A',
+                    },
+                    fontFamily: {
+                        montserrat: ['Montserrat', 'sans-serif'],
+                        inter: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="bg-slate-950 text-slate-100 font-inter overflow-x-hidden">
+
+    <!-- Header (Same as Destinations) -->
+    <header id="navbar" class="fixed top-0 left-0 w-full z-50 py-4">
+        <div class="container mx-auto px-4 md:px-8">
+            <nav class="flex items-center justify-between glass-dark px-6 py-4 rounded-2xl shadow-lg border border-white/10">
+                <a href="../../index.html" class="flex items-center gap-2 group">
+                    <div class="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center">
+                        <i data-lucide="plane" class="text-white w-6 h-6"></i>
+                    </div>
+                    <span class="text-2xl font-bold font-montserrat tracking-tight"><span class="text-blue-500">Trave</span>luxe</span>
+                </a>
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="../../index.html" class="nav-link font-medium">Home</a>
+                    <a href="destinations.html" class="nav-link font-medium">Destinations</a>
+                    <a href="#" class="nav-link font-medium text-blue-400">Packages</a>
+                    <a href="about.html" class="nav-link font-medium">About</a>
+                    <a href="contact.html" class="nav-link font-medium">Contact</a>
+                </div>
+                <div class="flex items-center gap-4">
+                    <a href="booking.html" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-2.5 rounded-xl font-semibold transition-all">Book Now</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="pt-32 pb-24">
+        <section class="container mx-auto px-4 md:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <span class="text-blue-500 font-bold uppercase tracking-widest text-sm mb-2 block">Special Curated Deals</span>
+                <h1 class="text-4xl md:text-6xl font-black font-montserrat mb-6">Exclusive <span class="text-gradient">Travel Packages</span></h1>
+                <p class="text-slate-400 max-w-2xl mx-auto">Explore our hand-picked selection of luxury escapes, adrenaline adventures, and cultural immersions.</p>
+            </div>
+
+            <!-- Packages List -->
+            <div class="space-y-12">
+                <!-- Package Item 1 -->
+                <div class="glass rounded-[40px] overflow-hidden border-white/5 flex flex-col lg:flex-row shadow-2xl" data-aos="fade-up">
+                    <div class="lg:w-2/5 relative h-72 lg:h-auto">
+                        <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Package" class="w-full h-full object-cover">
+                        <div class="absolute top-6 left-6 bg-blue-600 text-white px-4 py-2 rounded-xl text-sm font-bold uppercase">7 Days / 6 Nights</div>
+                    </div>
+                    <div class="lg:w-3/5 p-8 md:p-12 flex flex-col">
+                        <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+                            <div>
+                                <h2 class="text-3xl font-black font-montserrat mb-2">Bora Bora Overwater Luxury</h2>
+                                <div class="flex items-center gap-2 text-slate-400">
+                                    <i data-lucide="map-pin" class="w-4 h-4"></i> French Polynesia
+                                </div>
+                            </div>
+                            <div class="text-right">
+                                <span class="block text-sm text-slate-500 uppercase font-bold">Price per person</span>
+                                <span class="text-4xl font-black text-blue-500">$2,499</span>
+                            </div>
+                        </div>
+                        <p class="text-slate-400 mb-8 leading-relaxed">Experience the ultimate tropical paradise in a private overwater bungalow. This all-inclusive package features gourmet dining, private lagoon tours, and spa treatments under the sun.</p>
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mb-10">
+                            <div class="flex items-center gap-3 text-sm font-bold text-slate-300">
+                                <i data-lucide="wifi" class="text-blue-500 w-5 h-5"></i> Free WiFi
+                            </div>
+                            <div class="flex items-center gap-3 text-sm font-bold text-slate-300">
+                                <i data-lucide="utensils" class="text-blue-500 w-5 h-5"></i> All Meals
+                            </div>
+                            <div class="flex items-center gap-3 text-sm font-bold text-slate-300">
+                                <i data-lucide="plane" class="text-blue-500 w-5 h-5"></i> Flights Inc.
+                            </div>
+                            <div class="flex items-center gap-3 text-sm font-bold text-slate-300">
+                                <i data-lucide="car" class="text-blue-500 w-5 h-5"></i> Transfers
+                            </div>
+                        </div>
+                        <div class="mt-auto flex items-center justify-between border-t border-white/5 pt-8">
+                            <div class="flex items-center gap-1 font-bold">
+                                <i data-lucide="star" class="text-accent fill-accent w-5 h-5"></i>
+                                <i data-lucide="star" class="text-accent fill-accent w-5 h-5"></i>
+                                <i data-lucide="star" class="text-accent fill-accent w-5 h-5"></i>
+                                <i data-lucide="star" class="text-accent fill-accent w-5 h-5"></i>
+                                <i data-lucide="star" class="text-accent fill-accent w-5 h-5"></i>
+                                <span class="ml-2 text-slate-400">(42 Reviews)</span>
+                            </div>
+                            <a href="booking.html" class="bg-blue-600 hover:bg-blue-700 text-white px-10 py-4 rounded-2xl font-black transition-all shadow-lg active:scale-95">Book This Deal</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Package Item 2 (Reversed) -->
+                <div class="glass rounded-[40px] overflow-hidden border-white/5 flex flex-col lg:flex-row-reverse shadow-2xl" data-aos="fade-up">
+                    <div class="lg:w-2/5 relative h-72 lg:h-auto">
+                        <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Package" class="w-full h-full object-cover">
+                        <div class="absolute top-6 right-6 bg-secondary text-white px-4 py-2 rounded-xl text-sm font-bold uppercase">5 Days / 4 Nights</div>
+                    </div>
+                    <div class="lg:w-3/5 p-8 md:p-12 flex flex-col">
+                        <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+                            <div>
+                                <h2 class="text-3xl font-black font-montserrat mb-2">Swiss Alps Summit Quest</h2>
+                                <div class="flex items-center gap-2 text-slate-400">
+                                    <i data-lucide="map-pin" class="w-4 h-4"></i> Switzerland
+                                </div>
+                            </div>
+                            <div class="lg:text-right">
+                                <span class="block text-sm text-slate-500 uppercase font-bold">Price per person</span>
+                                <span class="text-4xl font-black text-secondary">$1,799</span>
+                            </div>
+                        </div>
+                        <p class="text-slate-400 mb-8 leading-relaxed">Conquer the peaks with our professional mountain guides. This adventure includes premium camping gear, summit tickets, and gourmet mountain-side meals under the stars.</p>
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mb-10">
+                            <div class="flex items-center gap-3 text-sm font-bold text-slate-300">
+                                <i data-lucide="map" class="text-secondary w-5 h-5"></i> Pro Guide
+                            </div>
+                            <div class="flex items-center gap-3 text-sm font-bold text-slate-300">
+                                <i data-lucide="tent" class="text-secondary w-5 h-5"></i> Gear Inc.
+                            </div>
+                            <div class="flex items-center gap-3 text-sm font-bold text-slate-300">
+                                <i data-lucide="camera" class="text-secondary w-5 h-5"></i> Photography
+                            </div>
+                            <div class="flex items-center gap-3 text-sm font-bold text-slate-300">
+                                <i data-lucide="heart" class="text-secondary w-5 h-5"></i> Insurance
+                            </div>
+                        </div>
+                        <div class="mt-auto flex items-center justify-between border-t border-white/5 pt-8">
+                            <div class="flex items-center gap-1 font-bold">
+                                <i data-lucide="star" class="text-accent fill-accent w-5 h-5"></i>
+                                <i data-lucide="star" class="text-accent fill-accent w-5 h-5"></i>
+                                <i data-lucide="star" class="text-accent fill-accent w-5 h-5"></i>
+                                <i data-lucide="star" class="text-accent fill-accent w-5 h-5"></i>
+                                <i data-lucide="star" class="text-accent fill-accent w-5 h-5"></i>
+                                <span class="ml-2 text-slate-400">(28 Reviews)</span>
+                            </div>
+                            <a href="booking.html" class="bg-secondary hover:bg-cyan-600 text-white px-10 py-4 rounded-2xl font-black transition-all shadow-lg active:scale-95">Book This Deal</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            lucide.createIcons();
+            AOS.init({ duration: 800, once: true });
+        });
+    </script>
+</body>
+</html>

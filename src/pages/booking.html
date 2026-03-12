@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Your Adventure | Traveluxe</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3B82F6',
+                        secondary: '#06B6D4',
+                        accent: '#F59E0B',
+                    },
+                    fontFamily: {
+                        montserrat: ['Montserrat', 'sans-serif'],
+                        inter: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="bg-slate-950 text-slate-100 font-inter overflow-x-hidden">
+
+    <header id="navbar" class="fixed top-0 left-0 w-full z-50 py-4">
+        <div class="container mx-auto px-4 md:px-8">
+            <nav class="flex items-center justify-between glass-dark px-6 py-4 rounded-2xl shadow-lg border border-white/10">
+                <a href="../../index.html" class="flex items-center gap-2">
+                    <div class="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center">
+                        <i data-lucide="plane" class="text-white w-6 h-6"></i>
+                    </div>
+                    <span class="text-2xl font-bold font-montserrat tracking-tight"><span class="text-blue-500">Trave</span>luxe</span>
+                </a>
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="../../index.html" class="nav-link font-medium">Home</a>
+                    <a href="destinations.html" class="nav-link font-medium">Destinations</a>
+                    <a href="packages.html" class="nav-link font-medium">Packages</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="pt-32 pb-24">
+        <section class="container mx-auto px-4 md:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 max-w-7xl mx-auto">
+                <!-- Booking Form -->
+                <div class="lg:col-span-7" data-aos="fade-right">
+                    <div class="glass p-8 md:p-12 rounded-[40px] border-white/10 shadow-2xl">
+                        <h1 class="text-4xl font-black font-montserrat mb-8">Secure Your <span class="text-gradient">Adventure</span></h1>
+                        
+                        <form class="space-y-6">
+                            <div class="grid md:grid-cols-2 gap-6">
+                                <div class="flex flex-col gap-2">
+                                    <label class="text-xs font-bold uppercase text-slate-500 ml-2">Full Name</label>
+                                    <div class="relative">
+                                        <i data-lucide="user" class="absolute left-4 top-1/2 -translate-y-1/2 text-blue-500 w-5 h-5"></i>
+                                        <input type="text" placeholder="John Doe" class="w-full bg-slate-900/50 border border-white/10 rounded-2xl py-4 pl-12 pr-6 outline-none focus:border-blue-500 transition-all text-white">
+                                    </div>
+                                </div>
+                                <div class="flex flex-col gap-2">
+                                    <label class="text-xs font-bold uppercase text-slate-500 ml-2">Email Address</label>
+                                    <div class="relative">
+                                        <i data-lucide="mail" class="absolute left-4 top-1/2 -translate-y-1/2 text-blue-500 w-5 h-5"></i>
+                                        <input type="email" placeholder="john@example.com" class="w-full bg-slate-900/50 border border-white/10 rounded-2xl py-4 pl-12 pr-6 outline-none focus:border-blue-500 transition-all text-white">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="grid md:grid-cols-2 gap-6">
+                                <div class="flex flex-col gap-2">
+                                    <label class="text-xs font-bold uppercase text-slate-500 ml-2">Phone Number</label>
+                                    <div class="relative">
+                                        <i data-lucide="phone" class="absolute left-4 top-1/2 -translate-y-1/2 text-blue-500 w-5 h-5"></i>
+                                        <input type="tel" placeholder="+1 (555) 000-0000" class="w-full bg-slate-900/50 border border-white/10 rounded-2xl py-4 pl-12 pr-6 outline-none focus:border-blue-500 transition-all text-white">
+                                    </div>
+                                </div>
+                                <div class="flex flex-col gap-2">
+                                    <label class="text-xs font-bold uppercase text-slate-500 ml-2">Destination</label>
+                                    <div class="relative">
+                                        <i data-lucide="map-pin" class="absolute left-4 top-1/2 -translate-y-1/2 text-blue-500 w-5 h-5"></i>
+                                        <select class="w-full bg-slate-900/50 border border-white/10 rounded-2xl py-4 pl-12 pr-6 outline-none focus:border-blue-500 transition-all text-white appearance-none">
+                                            <option value="">Select Destination</option>
+                                            <option value="maldives">Maldives</option>
+                                            <option value="switzerland">Switzerland</option>
+                                            <option value="japan">Kyoto, Japan</option>
+                                            <option value="france">Paris, France</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="grid md:grid-cols-2 gap-6">
+                                <div class="flex flex-col gap-2">
+                                    <label class="text-xs font-bold uppercase text-slate-500 ml-2">Departure Date</label>
+                                    <div class="relative">
+                                        <i data-lucide="calendar" class="absolute left-4 top-1/2 -translate-y-1/2 text-blue-500 w-5 h-5"></i>
+                                        <input type="date" class="w-full bg-slate-900/50 border border-white/10 rounded-2xl py-4 pl-12 pr-6 outline-none focus:border-blue-500 transition-all text-white">
+                                    </div>
+                                </div>
+                                <div class="flex flex-col gap-2">
+                                    <label class="text-xs font-bold uppercase text-slate-500 ml-2">Travelers</label>
+                                    <div class="relative">
+                                        <i data-lucide="users" class="absolute left-4 top-1/2 -translate-y-1/2 text-blue-500 w-5 h-5"></i>
+                                        <input type="number" min="1" max="20" placeholder="1" class="w-full bg-slate-900/50 border border-white/10 rounded-2xl py-4 pl-12 pr-6 outline-none focus:border-blue-500 transition-all text-white">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="flex flex-col gap-2">
+                                <label class="text-xs font-bold uppercase text-slate-500 ml-2">Special Notes</label>
+                                <textarea placeholder="Any special requirements or dietary needs?" rows="4" class="w-full bg-slate-900/50 border border-white/10 rounded-2xl py-4 px-6 outline-none focus:border-blue-500 transition-all text-white"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white py-5 rounded-2xl font-black text-xl transition-all shadow-xl shadow-blue-600/20 active:scale-95 flex items-center justify-center gap-3">
+                                Confirm Booking <i data-lucide="arrow-right"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Sidebar Info -->
+                <div class="lg:col-span-5" data-aos="fade-left">
+                    <div class="space-y-8">
+                        <div class="glass p-8 rounded-[40px] border-white/10 shadow-xl">
+                            <h3 class="text-2xl font-bold font-montserrat mb-6">Booking <span class="text-blue-400">Benefits</span></h3>
+                            <ul class="space-y-6">
+                                <li class="flex gap-4">
+                                    <div class="w-10 h-10 bg-blue-600/20 text-blue-500 rounded-full flex items-center justify-center shrink-0">
+                                        <i data-lucide="shield-check" class="w-5 h-5"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-bold">Secure Payment</h4>
+                                        <p class="text-sm text-slate-400">100% encrypted and secure checkout process.</p>
+                                    </div>
+                                </li>
+                                <li class="flex gap-4">
+                                    <div class="w-10 h-10 bg-green-600/20 text-green-500 rounded-full flex items-center justify-center shrink-0">
+                                        <i data-lucide="refresh-ccw" class="w-5 h-5"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-bold">Free Cancellation</h4>
+                                        <p class="text-sm text-slate-400">Cancel for free up to 48 hours before departure.</p>
+                                    </div>
+                                </li>
+                                <li class="flex gap-4">
+                                    <div class="w-10 h-10 bg-accent/20 text-accent rounded-full flex items-center justify-center shrink-0">
+                                        <i data-lucide="badge-percent" class="w-5 h-5"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-bold">Luxury Rewards</h4>
+                                        <p class="text-sm text-slate-400">Earn points on every booking for future travel.</p>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="bg-blue-600 p-8 rounded-[40px] shadow-2xl relative overflow-hidden">
+                            <div class="absolute -top-10 -right-10 w-40 h-40 bg-white/10 rounded-full blur-3xl"></div>
+                            <h3 class="text-2xl font-bold font-montserrat mb-4">Need Help?</h3>
+                            <p class="text-blue-100 mb-6">Our travel experts are available 24/7 to assist with your booking.</p>
+                            <a href="mailto:support@traveluxe.com" class="inline-flex items-center gap-2 bg-white text-blue-600 px-6 py-3 rounded-2xl font-bold hover:bg-slate-100 transition-all">
+                                <i data-lucide="mail" class="w-5 h-5"></i> Contact Expert
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            lucide.createIcons();
+            AOS.init({ duration: 800, once: true });
+        });
+    </script>
+</body>
+</html>

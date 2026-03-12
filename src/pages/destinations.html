@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations | Traveluxe Adventure</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3B82F6',
+                        secondary: '#06B6D4',
+                        accent: '#F59E0B',
+                        dark: '#0F172A',
+                    },
+                    fontFamily: {
+                        montserrat: ['Montserrat', 'sans-serif'],
+                        inter: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <!-- Libraries -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="bg-slate-950 text-slate-100 font-inter overflow-x-hidden">
+
+    <!-- Navbar (Simplified/Replicated) -->
+    <header id="navbar" class="fixed top-0 left-0 w-full z-50 py-4">
+        <div class="container mx-auto px-4 md:px-8">
+            <nav class="flex items-center justify-between glass-dark px-6 py-4 rounded-2xl shadow-lg border border-white/10">
+                <a href="../../index.html" class="flex items-center gap-2 group">
+                    <div class="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center">
+                        <i data-lucide="plane" class="text-white w-6 h-6"></i>
+                    </div>
+                    <span class="text-2xl font-bold font-montserrat tracking-tight"><span class="text-blue-500">Trave</span>luxe</span>
+                </a>
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="../../index.html" class="nav-link font-medium">Home</a>
+                    <a href="#" class="nav-link font-medium text-blue-400">Destinations</a>
+                    <a href="packages.html" class="nav-link font-medium">Packages</a>
+                    <a href="about.html" class="nav-link font-medium">About</a>
+                    <a href="contact.html" class="nav-link font-medium">Contact</a>
+                </div>
+                <div class="flex items-center gap-4">
+                    <button class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-2.5 rounded-xl font-semibold transition-all">Book Now</button>
+                    <button id="mobile-menu-btn" class="md:hidden p-2 hover:bg-white/10 rounded-lg"><i data-lucide="menu" class="w-6 h-6"></i></button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="pt-32 pb-24">
+        <section class="container mx-auto px-4 md:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <span class="text-blue-500 font-bold uppercase tracking-widest text-sm mb-2 block">Choose Your Journey</span>
+                <h1 class="text-4xl md:text-6xl font-black font-montserrat mb-6">Explore <span class="text-gradient">Destinations</span></h1>
+                
+                <!-- Search & Filters -->
+                <div class="max-w-4xl mx-auto mt-12">
+                    <div class="glass p-4 rounded-3xl flex flex-col md:flex-row gap-4 items-center shadow-2xl border-white/10">
+                        <div class="flex-1 flex items-center gap-4 px-6 py-3 bg-slate-900/50 rounded-2xl w-full">
+                            <i data-lucide="search" class="text-blue-500 w-5 h-5"></i>
+                            <input type="text" placeholder="Search by destination name..." class="bg-transparent border-none outline-none text-white w-full placeholder-slate-500">
+                        </div>
+                        <div class="flex gap-4 w-full md:w-auto">
+                            <select class="bg-slate-900 border border-white/10 rounded-2xl px-6 py-3 text-sm font-bold text-slate-300 outline-none focus:border-blue-500 flex-1 md:flex-none">
+                                <option value="all">All Regions</option>
+                                <option value="asia">Asia</option>
+                                <option value="europe">Europe</option>
+                                <option value="africa">Africa</option>
+                                <option value="americas">Americas</option>
+                            </select>
+                            <button class="bg-blue-600 text-white px-8 py-3 rounded-2xl font-bold hover:bg-blue-700 transition-all">Filter</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Destinations Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+                <!-- Destinations will be cards like on home page -->
+                <!-- Repeated for a full grid -->
+                <!-- Card 1 -->
+                <div class="group relative rounded-3xl overflow-hidden card-hover" data-aos="fade-up">
+                    <div class="aspect-[3/4] overflow-hidden">
+                        <img src="https://plus.unsplash.com/premium_photo-1666432045848-3fdbb2c74531?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8TWFsZGl2ZXN8ZW58MHx8MHx8fDA%3D" alt="Maldives" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent"></div>
+                    <div class="absolute bottom-6 left-6 right-6">
+                        <h3 class="text-2xl font-bold font-montserrat">Maldives</h3>
+                        <p class="text-slate-300 text-sm mb-4">Indian Ocean</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-blue-400 font-bold">$1,200</span>
+                            <div class="flex items-center gap-1"><i data-lucide="star" class="w-4 h-4 text-accent fill-accent"></i> 4.9</div>
+                        </div>
+                    </div>
+                </div>
+                <!-- ... more cards ... -->
+                <div class="group relative rounded-3xl overflow-hidden card-hover" data-aos="fade-up" data-aos-delay="100">
+                    <div class="aspect-[3/4] overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Kyoto" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent"></div>
+                    <div class="absolute bottom-6 left-6 right-6">
+                        <h3 class="text-2xl font-bold font-montserrat">Kyoto</h3>
+                        <p class="text-slate-300 text-sm mb-4">Japan</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-blue-400 font-bold">$980</span>
+                            <div class="flex items-center gap-1"><i data-lucide="star" class="w-4 h-4 text-accent fill-accent"></i> 4.9</div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Add 6 more items with different images/names -->
+                <div class="group relative rounded-3xl overflow-hidden card-hover" data-aos="fade-up" data-aos-delay="200">
+                    <div class="aspect-[3/4] overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Italy" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent"></div>
+                    <div class="absolute bottom-6 left-6 right-6">
+                        <h3 class="text-2xl font-bold font-montserrat">Cinque Terre</h3>
+                        <p class="text-slate-300 text-sm mb-4">Italy</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-blue-400 font-bold">$850</span>
+                            <div class="flex items-center gap-1"><i data-lucide="star" class="w-4 h-4 text-accent fill-accent"></i> 4.8</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="group relative rounded-3xl overflow-hidden card-hover" data-aos="fade-up" data-aos-delay="300">
+                    <div class="aspect-[3/4] overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Paris" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent"></div>
+                    <div class="absolute bottom-6 left-6 right-6">
+                        <h3 class="text-2xl font-bold font-montserrat">Paris</h3>
+                        <p class="text-slate-300 text-sm mb-4">France</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-blue-400 font-bold">$1,100</span>
+                            <div class="flex items-center gap-1"><i data-lucide="star" class="w-4 h-4 text-accent fill-accent"></i> 4.7</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="group relative rounded-3xl overflow-hidden card-hover" data-aos="fade-up" data-aos-delay="0">
+                    <div class="aspect-[3/4] overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Venice" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent"></div>
+                    <div class="absolute bottom-6 left-6 right-6">
+                        <h3 class="text-2xl font-bold font-montserrat">Venice</h3>
+                        <p class="text-slate-300 text-sm mb-4">Italy</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-blue-400 font-bold">$1,299</span>
+                            <div class="flex items-center gap-1"><i data-lucide="star" class="w-4 h-4 text-accent fill-accent"></i> 4.8</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="group relative rounded-3xl overflow-hidden card-hover" data-aos="fade-up" data-aos-delay="100">
+                    <div class="aspect-[3/4] overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1542332213-9b5a5a3fad35?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Bali" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent"></div>
+                    <div class="absolute bottom-6 left-6 right-6">
+                        <h3 class="text-2xl font-bold font-montserrat">Bali</h3>
+                        <p class="text-slate-300 text-sm mb-4">Indonesia</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-blue-400 font-bold">$750</span>
+                            <div class="flex items-center gap-1"><i data-lucide="star" class="w-4 h-4 text-accent fill-accent"></i> 4.9</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="group relative rounded-3xl overflow-hidden card-hover" data-aos="fade-up" data-aos-delay="200">
+                    <div class="aspect-[3/4] overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Santorini" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent"></div>
+                    <div class="absolute bottom-6 left-6 right-6">
+                        <h3 class="text-2xl font-bold font-montserrat">Santorini</h3>
+                        <p class="text-slate-300 text-sm mb-4">Greece</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-blue-400 font-bold">$1,400</span>
+                            <div class="flex items-center gap-1"><i data-lucide="star" class="w-4 h-4 text-accent fill-accent"></i> 4.9</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="group relative rounded-3xl overflow-hidden card-hover" data-aos="fade-up" data-aos-delay="300">
+                    <div class="aspect-[3/4] overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1534067783941-51c9c23ecefd?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Safari" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent"></div>
+                    <div class="absolute bottom-6 left-6 right-6">
+                        <h3 class="text-2xl font-bold font-montserrat">National Park</h3>
+                        <p class="text-slate-300 text-sm mb-4">Kenya</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-blue-400 font-bold">$1,800</span>
+                            <div class="flex items-center gap-1"><i data-lucide="star" class="w-4 h-4 text-accent fill-accent"></i> 4.9</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Detailed Footer (Shared) -->
+    <!-- ... simplified for now, should replicate home footer ... -->
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            lucide.createIcons();
+            AOS.init({ duration: 800, once: true });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    --primary: #3B82F6;
+    --secondary: #06B6D4;
+    --accent: #F59E0B;
+    --background: #0F172A;
+    --text: #F1F5F9;
+}
+
+@layer base {
+    body {
+        font-family: 'Inter', sans-serif;
+        @apply bg-slate-950 text-slate-100;
+    }
+    h1, h2, h3, h4, h5, h6 {
+        font-family: 'Montserrat', sans-serif;
+    }
+}
+
+/* Glassmorphism */
+.glass {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.glass-dark {
+    background: rgba(15, 23, 42, 0.8);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    @apply bg-slate-900;
+}
+::-webkit-scrollbar-thumb {
+    @apply bg-blue-600 rounded-full;
+}
+::-webkit-scrollbar-thumb:hover {
+    @apply bg-blue-500;
+}
+
+/* Animations */
+.hover-zoom {
+    @apply transition-transform duration-500 hover:scale-110;
+}
+
+.card-hover {
+    @apply transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl hover:shadow-blue-500/20;
+}
+
+/* Navigation */
+.nav-link {
+    @apply relative overflow-hidden transition-colors duration-300 hover:text-blue-400;
+}
+.nav-link::after {
+    content: '';
+    @apply absolute bottom-0 left-0 w-full h-0.5 bg-blue-400 transform scale-x-0 transition-transform duration-300 origin-right;
+}
+.nav-link:hover::after {
+    @apply scale-x-100 origin-left;
+}
+
+/* Custom Gradients */
+.bg-hero-gradient {
+    background: linear-gradient(135deg, rgba(15, 23, 42, 0.9) 0%, rgba(59, 130, 246, 0.2) 100%);
+}
+
+.text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-cyan-400;
+}
+
+/* Swiper Customization */
+.swiper-button-next, .swiper-button-prev {
+    @apply !text-blue-500 after:!text-2xl;
+}
+.swiper-pagination-bullet {
+    @apply !bg-blue-500;
+}
